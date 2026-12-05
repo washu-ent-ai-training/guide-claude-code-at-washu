@@ -141,4 +141,4 @@ No. Put your conventions in `CLAUDE.md` (or in `AGENTS.md`, imported from `CLAUD
 ---
 
 <p align="center"><sub><b>DRAFT</b> · WashU IT Enterprise AI · Washington University in St. Louis<br>
-This guide summarizes good practice. WashU policy and your agreements govern.</sub></p>
+This guide summarizes good practice. WashU policy and your agreements govern. For WashU internal use; see <a href="LICENSE">LICENSE</a>.</sub></p>
