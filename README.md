@@ -16,7 +16,7 @@
 ## In one minute
 
 [Claude Code](https://docs.claude.com/en/docs/claude-code/overview) is an AI coding agent that reads your files, runs
-commands, and writes code on your computer. At WashU, sign in with your **WashU Claude account**, not a personal one.
+commands, and writes code on your computer. At WashU, sign in with your **WashU Claude account using your @wustl.edu email**, not a personal one.
 
 - **Your working folder is your data boundary.** Whatever Claude Code reads is sent to the model to generate a response.
 - **Never put PHI in Claude Code.** Use Claude Secure for work involving protected health information.
@@ -63,7 +63,7 @@ files out of the folder comes first.**
 
 - **Review commands before you approve them.** Use allow rules for routine, read-only commands instead of approving everything.
 - **Be careful with bypass mode.** `--dangerously-skip-permissions` runs every command without asking. Use it only in a throwaway sandbox with no real credentials.
-- **Use your WashU account.** No personal accounts or personal API keys for WashU work. Run `/status` to check which account Claude Code is using.
+- **Use your @wustl.edu account.** No personal accounts or personal API keys for WashU work. Run `/status` and confirm it shows your @wustl.edu email before you start. A personal account doesn't carry WashU's data protections.
 - **Know what a session can reach.** Keep repositories in WashU-managed places, and check for mounted drives, cloud credentials, and shared folders before you start.
 
 ## Code and input you didn't write
@@ -116,7 +116,7 @@ Ask WashU IT about Anthropic's Life Sciences Verification Program.
 Only when your role requires it. Use synthetic or de-identified records for development and testing wherever you can.
 
 **Can I use my own API key or a personal account?**
-Not for WashU work. Use your WashU Claude account.
+Not for WashU work. Use your WashU Claude account (your @wustl.edu email).
 
 **Does Claude Code learn from my corrections?**
 No. Put your conventions in `CLAUDE.md` (or in `AGENTS.md`, imported from `CLAUDE.md`, if you also use other agents).
