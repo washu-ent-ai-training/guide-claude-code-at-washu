@@ -1,16 +1,19 @@
 {
   "permissions": {
     "allow": [
-      "Bash(ls:*)",
+      "Bash(ls)",
       "Bash(git status)",
-      "Bash(git diff:*)"
+      "Bash(git diff)",
+      "Bash(git diff --stat)"
     ],
     "deny": [
       "Read(./.env)",
       "Read(./.env.*)",
       "Read(./secrets/**)",
       "Read(~/.ssh/**)",
-      "Read(~/.aws/**)"
+      "Read(~/.aws/**)",
+      "Bash(cat *.env*)",
+      "Bash(git diff --no-index *)"
     ]
   },
   "cleanupPeriodDays": 14

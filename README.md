@@ -24,7 +24,8 @@
 commands, and writes code on your computer. At WashU, sign in to the **WashU-managed Claude workspace** through WashU sign-in, not a personal account.
 
 - **Your working folder is your data boundary.** Whatever Claude Code reads is sent to the model to generate a response.
-- **Never put PHI in Claude Code.** Use Claude Secure for work involving protected health information.
+- **Never put PHI in Claude Code.** Check [ai.wustl.edu](https://ai.wustl.edu/) for the tools approved for protected health information.
+- **Use the minimum data needed, and delete sessions when you're done.**
 - **You're accountable for the code.** Read it, test it, and don't run what you don't understand.
 
 ## Your working folder is your data boundary
@@ -62,7 +63,7 @@ files out of the folder comes first.**
 | Source code and documentation | **PHI**, including in datasets, logs, and extracts |
 | Research code, methods, and non-PHI data | **Secrets:** `.env` files, keys, tokens, certificates |
 | Synthetic or properly de-identified test data | **Controlled or export-restricted** code and data |
-| FERPA records only when your role requires it (prefer test data) | **Restricted datasets** whose data use agreement, IRB protocol, or sponsor bars cloud processing |
+| FERPA records in the course of your work, using the minimum needed (prefer test data) | **Restricted datasets** whose data use agreement, IRB protocol, or sponsor bars cloud processing |
 
 ## Set up your guardrails
 
@@ -77,9 +78,14 @@ files out of the folder comes first.**
 |---|---|---|
 | You're accountable for generated code. Read it, test it, and keep unreviewed code out of production. | Confirm a suggested package exists, is maintained, and has a suitable license. AI tools can suggest names that don't exist, and attackers register look-alikes. | A `CLAUDE.md` in a cloned repo, a web page, or tool output can carry instructions. Read instruction files you didn't write, and use only MCP servers and plugins WashU has enabled. |
 
+## Two data habits
+
+- **Use the minimum data needed.** Give the tool only the files, rows, and fields the task requires, especially for anything you want to protect. Smaller is safer, and usually gives better answers.
+- **Delete chats and sessions when you're done.** Don't keep conversations or transcripts with sensitive context longer than you need them.
+
 ## Where your session data lives
 
-- **On your computer.** Session transcripts are stored in plain text under `~/.claude/projects/`, including what Claude read. They're deleted after 30 days by default; set `cleanupPeriodDays` in your settings to shorten that.
+- **On your computer.** Session transcripts are stored in plain text under `~/.claude/projects/`, including what Claude read. They're deleted after 30 days by default; set `cleanupPeriodDays` in your settings to shorten that, and delete a project's sessions yourself when the work is done.
 - **Feedback commands send your session.** `/feedback` and `/bug` send the transcript, code included, to Anthropic. Skip them on sensitive work.
 - **Shared and research computing.** Follow the cluster's rules for where agents may run. Never run Claude Code with elevated privileges, and keep your credentials out of shared environments.
 
@@ -112,13 +118,13 @@ Claude Code reads `AGENTS.md` on its own only when there's no `CLAUDE.md`, so th
 ## Common questions
 
 **Can I use Claude Code with patient data?**
-No. Use Claude Secure for PHI. If a project needs PHI in an application or pipeline, talk to WashU IT before you build.
+No. Check [ai.wustl.edu](https://ai.wustl.edu/) for the tools approved for PHI. If a project needs PHI in an application or pipeline, talk to WashU IT before you build.
 
 **Claude declines legitimate life sciences work. What can I do?**
 Ask WashU IT about Anthropic's Life Sciences Verification Program.
 
 **Can I develop against student data?**
-Only when your role requires it. Use synthetic or de-identified records for development and testing wherever you can.
+Yes, in the course of your work. Use the minimum data needed, and use synthetic or de-identified records for development and testing wherever you can.
 
 **Can I use my own API key or a personal account?**
 Not for WashU work. Use the WashU-managed Claude account. A personal account isn't covered, even if it uses your @wustl.edu email.
@@ -130,7 +136,7 @@ No. Put your conventions in `CLAUDE.md` (or in `AGENTS.md`, imported from `CLAUD
 
 - [Claude Code documentation](https://docs.claude.com/en/docs/claude-code/overview)
 - [Claude Code settings and permissions](https://docs.claude.com/en/docs/claude-code/settings)
-- For access or questions about Claude at WashU, contact WashU IT.
+- For current approvals and access, see [ai.wustl.edu](https://ai.wustl.edu/), or contact WashU IT.
 
 ---
 
