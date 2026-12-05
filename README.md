@@ -83,6 +83,20 @@ files out of the folder comes first.**
 Claude Code isn't retrained on your corrections. Put project conventions in a `CLAUDE.md` file at the project root so
 every session starts with them. [`templates/CLAUDE.md`](templates/CLAUDE.md) is a starting point.
 
+**Using more than one AI coding tool? Recommended: keep shared rules in `AGENTS.md`.** `CLAUDE.md` is Claude Code's
+native file. `AGENTS.md` is the shared standard that Codex, GitHub Copilot, and other agents read. Put your
+project's rules in `AGENTS.md`, and make `CLAUDE.md` import it, adding anything only Claude needs:
+
+```markdown
+@AGENTS.md
+
+## Claude Code only
+- Use plan mode for changes that touch more than one module.
+```
+
+Claude Code reads `AGENTS.md` on its own only when there's no `CLAUDE.md`, so the import keeps both working. See the
+[AGENTS.md guide](https://github.com/washu-ent-ai-training/guide-agents-md).
+
 ## Templates in this repository
 
 | File | What it does |
@@ -105,7 +119,7 @@ Only when your role requires it. Use synthetic or de-identified records for deve
 Not for WashU work. Use your WashU Claude account.
 
 **Does Claude Code learn from my corrections?**
-No. Put your conventions in `CLAUDE.md`.
+No. Put your conventions in `CLAUDE.md` (or in `AGENTS.md`, imported from `CLAUDE.md`, if you also use other agents).
 
 ## Learn more
 
