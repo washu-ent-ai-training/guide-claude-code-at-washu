@@ -11,12 +11,17 @@
 > **DRAFT.** This guide is still being reviewed and may change. It summarizes good practice and doesn't replace
 > WashU policy or your agreements. If anything here conflicts with policy, policy wins.
 
+> [!IMPORTANT]
+> **Personal accounts aren't covered, even with a @wustl.edu email.** An account you sign up for yourself isn't
+> protected by any WashU agreement. Use only the **WashU-managed workspace** you reach through WashU sign-in, and
+> remember that only specific tools and APIs are approved for PHI. Check **[ai.wustl.edu](https://ai.wustl.edu/)**.
+
 ---
 
 ## In one minute
 
 [Claude Code](https://docs.claude.com/en/docs/claude-code/overview) is an AI coding agent that reads your files, runs
-commands, and writes code on your computer. At WashU, sign in with your **WashU Claude account using your @wustl.edu email**, not a personal one.
+commands, and writes code on your computer. At WashU, sign in to the **WashU-managed Claude workspace** through WashU sign-in, not a personal account.
 
 - **Your working folder is your data boundary.** Whatever Claude Code reads is sent to the model to generate a response.
 - **Never put PHI in Claude Code.** Use Claude Secure for work involving protected health information.
@@ -63,7 +68,7 @@ files out of the folder comes first.**
 
 - **Review commands before you approve them.** Use allow rules for routine, read-only commands instead of approving everything.
 - **Be careful with bypass mode.** `--dangerously-skip-permissions` runs every command without asking. Use it only in a throwaway sandbox with no real credentials.
-- **Use your @wustl.edu account.** No personal accounts or personal API keys for WashU work. Run `/status` and confirm it shows your @wustl.edu email before you start. A personal account doesn't carry WashU's data protections.
+- **Use the WashU-managed account.** No personal accounts or personal API keys for WashU work. Run `/status` and confirm it shows WashU's organization, not just your email. A personal Claude account, even one created with your @wustl.edu email, isn't covered by WashU's agreements.
 - **Know what a session can reach.** Keep repositories in WashU-managed places, and check for mounted drives, cloud credentials, and shared folders before you start.
 
 ## Code and input you didn't write
@@ -116,7 +121,7 @@ Ask WashU IT about Anthropic's Life Sciences Verification Program.
 Only when your role requires it. Use synthetic or de-identified records for development and testing wherever you can.
 
 **Can I use my own API key or a personal account?**
-Not for WashU work. Use your WashU Claude account (your @wustl.edu email).
+Not for WashU work. Use the WashU-managed Claude account. A personal account isn't covered, even if it uses your @wustl.edu email.
 
 **Does Claude Code learn from my corrections?**
 No. Put your conventions in `CLAUDE.md` (or in `AGENTS.md`, imported from `CLAUDE.md`, if you also use other agents).
